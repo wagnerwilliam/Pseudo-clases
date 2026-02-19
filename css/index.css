@@ -1,0 +1,147 @@
+
+@keyframes appear {
+    0% {
+        opacity: 0;
+        transform: translateY(-1rem);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0rem);
+    }
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.pseudo {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1.5rem;
+    padding: 3rem;
+}
+
+.pseudo-clases {
+    max-width: 40rem;
+    background-color: rgb(238, 235, 232);
+    padding: 32px;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 32px;
+    border-radius: 10px;
+}
+
+.buttons {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 1rem;
+}
+
+
+.btn {
+    background-color: black;
+    padding: 1rem;
+    color: white;
+    border-radius: .3125rem;
+
+
+    &.primero:hover {
+        background-color: rgb(57, 56, 55);
+    }
+
+    &.segundo:hover {
+        background-color: rgb(192, 191, 189);
+        color: black;
+    }
+
+    &.tercero:hover {
+        background-color: transparent;
+        color: black;
+        border: 0.01rem solid black;
+    }
+
+    &.cuarto:hover {
+        padding: 1rem 5rem;
+    }
+}
+
+
+.bloque {
+    padding: 2rem;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem;
+    background-color: rgb(230, 227, 224);
+    max-width: 40rem;
+    border-radius: 10px;
+
+    & span {
+        background-color: black;
+        display: inline-block;
+        width: 0%;
+        height: 1px;
+        transition: 300ms
+    }
+
+    &:hover {
+        background-color: black;
+        color: white;
+    }
+
+}
+
+.bloque:hover span {
+    background-color: white;
+    width: 100%;
+}
+
+
+.content {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem;
+}
+
+
+/* Pseudo clases Target */
+
+.desplegable {
+    background-color: rgb(232, 232, 232);
+    max-width: 40rem;
+    padding: 2rem;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem;
+    border-radius: 10px;
+}
+
+.content {
+
+    & a {
+        background-color: lightgrey;
+        padding: 1rem;
+
+        &:hover {
+            background-color: rgb(203, 185, 185);
+        }
+    }
+
+    & p {
+        display: none;
+        animation: appear 200ms;
+
+        &:target {
+            display: block;
+        }
+    }
+
+}
